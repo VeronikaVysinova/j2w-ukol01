@@ -1,0 +1,42 @@
+html {
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: 'Roboto', "Arial Nova Light";
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    min-height: 150vh;
+    background-color: #9cede5;
+    color: rgba(255, 191, 0, 0.87);
+}
+.Informace{
+    border: rgba(255, 191, 0, 0.87);
+    background-color: rgba(255, 191, 0, 0.87);
+    padding: 20px;
+    border-radius: 10px;
+    font-family: 'Roboto', sans-serif;
+    color: #9cede5;
+    margin-bottom: 30px;
+}
+
+.Kdyakde{
+    border: rgba(255, 191, 0, 0.87);
+    background-color: rgba(255, 191, 0, 0.87);
+    padding: 20px;
+    border-radius: 10px;
+    font-family: 'Roboto', sans-serif;
+    color: #9cede5;
+    margin-bottom: 30px;
+}
+
+
+.jumbotron {
+    font-size: 72px;
+}
